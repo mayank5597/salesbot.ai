@@ -1,0 +1,10 @@
+build-devmp-code:
+ stage: build
+ script:
+    - sudo npm install -f     
+    - sudo npm run build
+
+ tags:
+  - develop
+ rules:
+   - if: '$CI_COMMIT_BRANCH == "develop"'

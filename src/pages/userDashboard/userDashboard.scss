@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+.powerBy {
+  object-fit: "contain";
+  height: "60px";
+  width: "18rem";
+}
+.filesDocType {
+  color: #fff;
+  border: 1px solid #383838;
+  border-radius: 16px;
+  padding: 8px 10px;
+}
+.filesButtonWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.filesBtnContainer {
+  height: 150px;
+  overflow-y: auto;
+}
+.dashboardMenuTitle {
+  font-family: Montserrat;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 30.48px;
+  text-align: left;
+  color: #ffffff;
+  margin-top: 50px;
+}
+.dashboardMenuDesc {
+  font-family: Nunito Sans;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 40px;
+  text-align: left;
+  color: #eeeeee;
+  margin-top: 12px;
+}
+.cardText {
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-family: Nunito Sans;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: #eeeeee;
+  margin-top: 25px !important;
+}
+.cardWrapper {
+  cursor: pointer;
+  height: 11rem;
+  border-radius: 20px;
+  border: 1px solid #383838;
+  padding: 1.3rem 1.6rem;
+}
+.cardWrapper:hover {
+  text-shadow: 0 0 2px white, 0 0 0px white, 0 0 2px white; 
+
+  box-shadow: 0 0 2px white, 0 0 0px white, 0 0 2px white; 
+}
+.cardContainer {
+  gap: 13px;
+  flex-wrap: nowrap !important;
+}
+.inputField {
+  background: #2f2f2f;
+  border-radius: 50px;
+  font-family: Montserrat;
+  margin-bottom: 100px;
+}
+.buttonCTA {
+  font-family: Montserrat !important;
+  font-weight: 600 !important;
+  line-height: 25.6px !important;
+  color: #ffffff !important;
+  border-radius: 50px !important;
+}
+.userDetailContainer {
+  display: flex !important;
+  flex-direction: row !important;
+  width: calc(100% - 40px);
+  align-items: center;
+  margin-bottom: 38px !important;
+  padding-inline: 20px !important;
+}
+.textUserName {
+  font-family: Nunito Sans;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 40px;
+  text-align: left;
+  color: #ffffff;
+}
+.headerBtnCtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.imageText {
+  font-family: Raleway;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28.18px;
+  text-align: center;
+  color: #ffffff;
+  margin-top: 14px;
+}
+.css-16ac5r2-MuiButtonBase-root-MuiListItemButton-root {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+/* For Webkit based browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+  width: 0px; /* Width of the scrollbar */
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #141518; /* Color of the track */
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888; /* Color of the scrollbar handle */
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Color of the scrollbar handle when hovered */
+}

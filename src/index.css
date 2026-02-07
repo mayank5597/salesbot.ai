@@ -1,0 +1,16 @@
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('../src/fonts/NunitoSans-Regular.woff2') format('woff2'),
+       url('../src/fonts/NunitoSans-Regular.woff') format('woff');
+  /* Add additional font weights and styles if needed */
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', sans-serif;
+    /* Other font properties like size, weight, etc. can be added here */
+}
+
+code {
+  font-family: 'Nunito Sans', sans-serif;
+}

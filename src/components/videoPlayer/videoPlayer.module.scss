@@ -1,0 +1,17 @@
+/* styles.css */
+.video_background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Ensure the video is behind the overlay */
+}
+.videoPlayer {
+  scale: 3.7;
+}
+@media screen and (max-width: 486px) {
+  .videoPlayer {
+    scale: 1.25;
+  }
+}

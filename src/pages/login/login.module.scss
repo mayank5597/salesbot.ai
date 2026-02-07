@@ -1,0 +1,57 @@
+.logo {
+  width: 307px;
+  z-index: 8;
+}
+.loginWrapper {
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  align-items: center;
+  justify-content: center;
+}
+.loginContainer {
+  max-width: 1880px;
+  margin: auto;
+}
+
+.loginBottomImgCtn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 32px !important;
+}
+.googleBtn {
+  font-size: 24px !important;
+  border: 4px solid #6d6d7e !important;
+}
+.loginBackgroundColor {
+  background: #131313 !important;
+  z-index: -1;
+  width: 100% !important;
+  position: absolute;
+}
+@media screen and (max-width: 658px) {
+  .loginBottomImgCtn {
+    flex-direction: column;
+    margin-bottom: 12px !important;
+  }
+}
+@media screen and (max-width: 478px) {
+  .logo {
+    width: 200px;
+  }
+  .googleBtn {
+    font-size: 17px !important;
+    border: 3px solid #6d6d7e !important;
+  }
+  .researchBot {
+    width: 150px;
+    margin-bottom: 3px;
+  }
+  .programmingCom {
+    width: 250px;
+  }
+}
